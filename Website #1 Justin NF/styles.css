@@ -1,0 +1,336 @@
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: white;
+    background-color: #000000;
+    background-image: url(isaacbackgroundimage.png);
+    background-size: auto;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    padding: 12px 12px 64px 12px;
+    position: relative;
+    background-attachment: scroll;  
+    background-position: center;
+}
+
+header {
+    padding: 20px;
+    display: flex;  
+    align-items: center;
+    justify-content: center;
+
+  
+}
+
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 32px;
+    display: flex;
+    background-color: #000000;
+    padding: 157px;
+
+}
+.title {
+    background-color:#000000;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+/*This font is used in the menus for The Binding Of Isaac! I found it online!*/
+ @font-face {
+      font-family: 'IsaacFont';
+      src: url('IsaacGame.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    
+h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-family: IsaacFont;
+    display: flex;
+    justify-content: center;
+    background-color: #EDE1e5;
+    color: #44383c;
+
+
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 4px;
+
+}
+
+.navbar a {
+    background-color: #6e4e48;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    flex: 1;
+     background: #BC8888;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    text-align: center;
+    box-shadow:
+        2px 5px 20px #740e0f,
+        -3px -11px 7px #43060b inset;
+}
+.navbar a:hover {
+    background-color: #f07575;
+}
+
+.flex-container {
+    display: flex;
+    gap: 20px;
+}
+
+.flex-container > div {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Images */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+/* Lists */
+
+ol, ul {
+    padding-left: 25px;
+}
+
+/* Table */
+
+table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 8px;
+    overflow-wrap: break-word;
+    vertical-align: top;
+}
+
+th:nth-child(1),
+td:nth-child(1) {
+    width: 20%;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+    width: 25%;
+}
+
+th:nth-child(3),
+td:nth-child(3) {
+    width: 55%;
+}
+
+td img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Form */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea, button {
+    font: inherit;
+    padding: 10px;
+    max-width: 100%;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+    padding: 20px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .flex-container {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    main {
+        padding: 15px;
+    }
+    
+
+    th, td {
+        padding: 5px;
+    }
+    .title {
+        background-color:#000000;
+        flex: 1;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        width: 100%;
+        gap: 10px;
+    }
+    .title h1 {
+        font-size: 14px;
+        padding: 0;
+        margin: 0;
+        min-width: 0;
+    }
+
+    .title img {
+        width: 45%;
+        height: auto;
+        min-width: 0;
+    }
+    
+}
+
+
+.hidden {
+    display: none !important;
+}
+.keepInMind {
+    background: red;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    text-align: center;
+    box-shadow:
+        2px 5px 20px #740e0f,
+        -3px -11px 7px #43060b inset;
+    margin-bottom: 20px;
+
+}
+
+.triggerWarning {
+    margin-top: 30px;
+    margin-bottom: 30px;
+     background: red;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    text-align: center;
+    box-shadow:
+        2px 5px 20px #740e0f,
+        -3px -11px 7px #43060b inset;
+}
+
+.imOKBtn{
+    position: relative;
+    padding: 0.875rem 1.75rem;
+    background-color: #22c55e;
+    color: #fff;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    display: flex;
+    margin: 20px auto;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 6px 0 #15803d;
+    transition: box-shadow 0.1s ease, top 0.1s ease,  background-color 0.2s ease, color 0.2s ease;
+    top: 0;
+    
+}
+.imOKBtn:hover{
+  background-color: #fff;
+  color: #111;       
+}
+
+.imOKBtn:active {
+  top: 6px;
+  box-shadow: 0 0 0 #15803d;
+}
+
+.textbody {
+    display: flex;
+    background-color:#3d2f61;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: block;
+    width: 100%;
+    margin-bottom: 1em;
+    padding: 0.875rem 1.75rem;
+
+}
+
+a:link {
+    color: white;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+a:active {
+    color: yellow;
+}
