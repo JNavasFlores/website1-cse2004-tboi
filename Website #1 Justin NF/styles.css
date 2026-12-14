@@ -84,7 +84,6 @@ p {
     margin-bottom: 15px;
 }
 
-/* Navigation */
 
 .navbar {
     display: flex;
@@ -175,8 +174,6 @@ td img {
     display: block;
 }
 
-/* Form */
-
 form {
     display: flex;
     flex-direction: column;
@@ -193,13 +190,11 @@ button {
     cursor: pointer;
 }
 
-/* Footer */
 
 footer {
     padding: 20px;
 }
 
-/* Mobile Layout */
 
 @media (max-width: 600px) {
 
